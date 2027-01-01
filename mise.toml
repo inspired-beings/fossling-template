@@ -1,6 +1,6 @@
 [tools]
-flutter = "3.44.7"
-java = "21.0.2"
+flutter = "3.50.4"
+java = "21.0.13+100000002.0.LTS"
 android-sdk = "22.0"
 
 [env]
